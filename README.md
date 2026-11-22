@@ -16,4 +16,5 @@
 ## How to Run
 
 - **Node.js self-test**: `node main.js`
+- **Test suite**: `npm test` (or `node test.js`)
 - **Browser UI**: Open `index.html`.
