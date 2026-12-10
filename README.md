@@ -1,8 +1,15 @@
 # Build your own React
 
-- **Category**: Front-end Framework / Library
-- **Language**: JavaScript (zero external dependencies)
-- **Original Tutorial**: [Build your own React — Rodrigo Pombo](https://pomb.us/build-your-own-react/)
+- **Category:** Front-end Framework / Library
+- **Language:** JavaScript (zero external dependencies)
+- **Built from:** [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) ([Build your own Front-end Framework / Library](https://github.com/codecrafters-io/build-your-own-x#build-your-own-front-end-framework--library))
+- **Specific Guide & Repo:** [Build your own React](https://pomb.us/build-your-own-react/) by Rodrigo Pombo ([pomber/didact](https://github.com/pomber/didact))
+
+## What I Learned
+
+- Why React replaced recursive virtual DOM diffing with a linked-list Fiber tree (`parent`, `child`, `sibling`, `alternate`) so rendering work can pause and resume between browser frames.
+- Why keeping DOM mutations out of the reconciliation pass and flushing `PLACEMENT`, `UPDATE`, and `DELETION` effects together in one `commitRoot` phase prevents half-rendered UI states.
+- Why hooks (`useState`, `useEffect`) rely on consistent call order across renders, since each Fiber stores its hook state cells and queued updaters sequentially by index.
 
 ## Architecture & Core Mechanics
 
